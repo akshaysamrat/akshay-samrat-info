@@ -9,3 +9,9 @@ The PDF is printed from `resume/resume.html` with Microsoft Edge. Edit the HTML,
 ```powershell
 & "C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --headless --disable-gpu --no-pdf-header-footer --print-to-pdf="$PWD\Akshay_Samrat_Resume.pdf" "file:///$($PWD -replace '\\','/')/resume/resume.html"
 ```
+
+On a Mac (no browser install needed, uses the system WebKit):
+
+```sh
+swift resume/html2pdf.swift resume/resume.html Akshay_Samrat_Resume.pdf
+```
