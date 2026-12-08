@@ -120,6 +120,10 @@
   .facts > div { padding:16px 18px; border:1px solid var(--line); border-radius:12px; background:var(--card); line-height:1.35; }
   .facts b { display:block; color:var(--ink); font:700 1.15rem/1.3 var(--sans); margin-bottom:4px; letter-spacing:-.01em; }
 
+  /* intro line above the video */
+  .intro-line { margin:34px 0 0; font-size:clamp(1.15rem, 2.4vw, 1.6rem); line-height:1.4; font-weight:600; letter-spacing:-.01em; max-width:52ch; }
+  .intro-line em { font-style:normal; color:var(--accent, #2563eb); }
+  @media (max-width:600px) { .intro-line { margin-top:20px; } }
   /* hero video banner */
   .hero-video { margin:28px 0 0; }
   .hv-frame { position:relative; aspect-ratio:16 / 9; border-radius:18px; overflow:hidden; background:#000;
@@ -279,6 +283,8 @@
 </header>
 
 <main class="wrap" id="main">
+  <p class="intro-line">A CBSE 90-percenter, a CSE engineer from SRM (main campus), a PGPM post-graduate in management, and 7+ years of work experience, <em>still figuring life out</em>.</p>
+
   <figure class="hero-video">
     <div class="hv-frame">
       <video id="heroVideo" muted loop playsinline controls preload="metadata" poster="assets/video/hero-poster.jpg"
@@ -366,6 +372,7 @@
           <li><b>Design:</b> buttons first, AI second. The model only extracts intent as validated JSON; code decides, and the model never sees personal data or the schedule</li>
           <li><b>Built:</b> multi-clinic data isolation (Postgres row-level security), no double booking by database constraint, appointment state machine, signed and idempotent webhooks, metered LLM routing, clinic portal and operations console</li>
           <li><b>Tested:</b> 370+ integration tests, browser tests, and a security campaign with 12 fixes, each with a regression test</li>
+          <li><b>Live-tested (Dec 2026):</b> a recorded end-to-end demo (register a clinic, set up the team and rules, a patient books on WhatsApp, staff get alerts) and a 34-check live test on real WhatsApp, the portal and the console in English, Roman Hindi, Hindi and Maithili: 25 passed, 9 bugs found, the top 3 fixed the same day with regression tests, then one full gate run before deploy</li>
           <li><b>New:</b> a public site on Cloudflare Workers with a strict Content-Security-Policy and a hands-on booking demo in three languages</li>
           <li><b>Also:</b> staff-approved "Suggest with AI" answers for the clinic FAQ, checked by a real-model eval harness</li>
           <li><b>Earlier version:</b> Python/FastAPI bot, live on WhatsApp as the demo</li>
@@ -394,6 +401,7 @@
           <li><b>Team:</b> a Gemini-based manager (Google Antigravity); builder, tester, security, docs and chat-review agents on free NVIDIA Nemotron models</li>
           <li><b>Guardrails:</b> helpers work only on their own branches behind a code gate; every claim is checked; each helper is scored by what it improved, never by volume</li>
           <li><b>Process:</b> build the whole batch first, then one review, one gate run (lint, types, tests, secret scan) on the exact commit, and one deploy with a written rollback point</li>
+          <li><b>Planning agents:</b> after a live test day, two planning agents turned the findings into 32 small, exact build orders, each with its root cause, files and the test that proves the fix</li>
         </ul>
         <div class="tags"><span class="tag">Multi-agent</span><span class="tag">Claude Code</span><span class="tag">NVIDIA Nemotron</span><span class="tag">Google Antigravity</span></div>
       </article>
