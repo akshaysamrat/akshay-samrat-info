@@ -38,11 +38,11 @@
   </div>
 
   <h2>Summary</h2>
-  <p>AI systems builder who takes LLM agents from a customer's problem to a running system. <b>7+ years (since May 2019)</b>
-  building enterprise integrations on MuleSoft for clients including Coca-Cola, Takeda, AmerisourceBergen and NiSource,
+  <p>AI systems builder who takes LLM agents from a customer's problem to a running system. <b>7+ years of client delivery (since May 2019)</b>,
+  mainly enterprise integrations on MuleSoft, for clients including Coca-Cola, Takeda, AmerisourceBergen and NiSource,
   including designing and presenting an <b>MCP-based AI sales assistant</b> to Coca-Cola. As a <b>personal learning project,
   now at pilot stage</b>, I am building a multilingual WhatsApp appointment assistant for clinics (English, Hindi and Maithili),
-  where the model understands and tested, access-controlled code acts. NVIDIA-Certified Professional: Agentic AI;
+  where the AI model only understands the message, and tested, access-controlled code makes every decision. NVIDIA-Certified Professional: Agentic AI;
   MuleSoft Certified Developer (Mule 4); PGPM, IMT Ghaziabad.</p>
 
   <h2>Customer-Facing AI Delivery</h2>
@@ -56,8 +56,8 @@
   <div class="head"><span>Multilingual WhatsApp Clinic Assistant <span class="tag">(Personal Learning Project • Pilot Stage)</span></span><span class="when">2026 • TypeScript</span></div>
   <ul>
     <li><b>Product:</b> multi-clinic design (clinics → branches → doctors). Patients book, reschedule, check in and share reports on WhatsApp; staff run the day from their own WhatsApp (today's list, arrivals, delays, follow-ups), a Next.js portal and an operations console. Android staff app on Google Play internal testing. Hosted in India (Oracle Cloud, Mumbai), so patient data stays in the country under DPDP.</li>
-    <li><b>Deterministic first, AI second:</b> buttons, lists and multilingual keyword rules answer first, with zero LLM tokens. The model only fills a Zod-validated JSON shape; code finds slots and books. A reply guard blocks any model sentence that contains a time, a price, a link or a medicine word. Names and phone numbers are redacted before every model call. Urgent symptoms are caught by rules and handed to a person.</li>
-    <li><b>Model routing and cost control:</b> one AI gateway for every call: budget check, PII redaction, response cache, route, call with retries and a fallback model, schema check with one repair retry, cost record. Routes are per task and stored in the database, with per-clinic overrides and an optional shadow model that scores a sample of calls. A monthly AI budget per clinic falls back to buttons only; every call is metered in micro-USD.</li>
+    <li><b>Deterministic first, AI second:</b> buttons, lists and multilingual keyword rules answer first, with zero LLM tokens. The model fills a Zod-validated JSON shape, with at most one short sentence for the patient; code finds slots and books. A reply guard blocks that sentence if it contains a time, a price, a link or a medicine word. Names and phone numbers are redacted before every model call. Urgent symptoms are caught by rules and handed to a person.</li>
+    <li><b>Model routing and cost control:</b> one AI gateway for every call: budget check, PII redaction, response cache, route, call with retries and a fallback model, schema check with one repair retry, cost record. Routes are per task and stored in the database, with per-clinic overrides and an optional shadow model that scores a sample of calls. When a clinic's monthly AI budget is used up, its assistant falls back to buttons only; every call is metered in micro-USD.</li>
     <li><b>Evals and tracing:</b> versioned prompts per AI task; an eval CLI with about 130 labelled cases across chat turns, intent parsing, staff commands and 12 prompt-injection cases; a per-call trace view in the console (model, prompt version, tokens, cost, latency, outcome).</li>
     <li><b>Correctness and security:</b> PostgreSQL row-level security per clinic, exclusion constraints against double booking, an appointment state machine, a transactional outbox, and signed, de-duplicated webhooks with work queued to BullMQ workers. Found and fixed 10+ weaknesses, each with a regression test; <b>500+ integration tests</b> on a real Postgres (Testcontainers), Playwright E2E and about <b>4,400 cross-clinic access checks</b>.</li>
     <li><b>How it is built:</b> I own the architecture spec, test on the real channel and decide what ships. A team of AI coding agents (Claude Code as reviewer, a Gemini-based manager, and builder, tester and security agents on NVIDIA Nemotron) works on its own branches behind a code gate: one review, one gate run and one deploy with a rollback point per batch, directed from my phone through an always-on cloud seat.</li>
@@ -97,7 +97,7 @@
   <div class="client">Clients: NiSource (US Energy Utility), JDA Software &amp; Fiat Chrysler</div>
   <ul>
     <li>RAML specs and REST APIs on Anypoint Exchange with basic auth and client ID policies; Workday, SOAP, HTTP, SFTP and IBM MQ integrations; migrated legacy IBM DataPower flows to MuleSoft; gathered requirements directly with the client.</li>
-    <li>Custom Mule SDK connector proofs of concept; Java Spring applications on AWS Lambda; converted DB2 scripts to AWS Aurora.</li>
+    <li>JDA: custom Mule SDK connector proofs of concept. Fiat Chrysler: built and deployed employee leave and loss-of-pay (LOP) APIs in Java Spring on AWS Lambda; converted DB2 scripts to AWS Aurora.</li>
   </ul>
   </div>
 
@@ -107,7 +107,7 @@
     <tr><td>Certifications</td><td><b>NVIDIA-Certified Professional: Agentic AI</b> (Sep 2026 – Sep 2028) • <b>MuleSoft Certified Developer – Level 1 (Mule 4)</b></td></tr>
     <tr><td>LLM systems</td><td>Model Context Protocol (server and client), tool and function calling, structured outputs, model routing with fallback and shadow evaluation, prompt and response caching, eval harnesses, prompt-injection testing, PII redaction, reply guards, multi-agent coding teams</td></tr>
     <tr><td>Integration (core strength)</td><td>Mule 4, API-led connectivity, RAML, DataWeave, Anypoint Exchange and API Manager, CloudHub, custom Mule SDK connectors, IBM MQ, WhatsApp Cloud API, Salesforce, Workday, Okta, Auth0</td></tr>
-    <tr><td>Hands-on languages</td><td>DataWeave, Java (Spring), Python (with AI coding tools), SQL</td></tr>
+    <tr><td>Hands-on languages</td><td>DataWeave, Python (with AI coding tools), SQL, Java (Spring, 2019)</td></tr>
     <tr><td>Project stack (agent-built, directed by me)</td><td>TypeScript, Node.js, NestJS, Next.js, PostgreSQL (row-level security, exclusion constraints, outbox), Valkey / Redis, BullMQ, Vitest, Testcontainers, Playwright, Docker</td></tr>
     <tr><td>Cloud</td><td>AWS (EC2, Lambda, S3, Aurora), Azure, Oracle Cloud, Cloudflare Workers, Linux, Git</td></tr>
     <tr><td>Spoken languages</td><td>English, Hindi, Maithili (native speaker)</td></tr>
@@ -116,11 +116,11 @@
 
   <div class="keep edu">
   <h2>Education &amp; Publications</h2>
-  <div class="head"><span>Post Graduate Programme in Management (PGPM, part-time) — IMT Ghaziabad</span><span class="when">2020 – 2021</span></div>
-  <div class="head"><span>B.Tech, Computer Science &amp; Engineering — SRM Institute of Science and Technology, Chennai</span><span class="when">2015 – 2019</span></div>
+  <div class="head"><span>Post Graduate Programme in Management (PGPM, part-time) — IMT Ghaziabad • 2020 – 2021</span></div>
+  <div class="head"><span>B.Tech (CSE) — SRM Institute of Science and Technology, Chennai • 2015 – 2019</span></div>
   <p>8.67 GPA • Technical Head, Gen Hybrid Labs • Published research: IJAST
     (<a href="http://sersc.org/journals/index.php/IJAST/article/view/10819" style="color:var(--accent);text-decoration:none">sersc.org/journals/index.php/IJAST/article/view/10819</a>)</p>
-  <div class="head"><span>Class 12, CBSE — Surendra Nath Centenary School, Ranchi</span><span class="when">2013 – 2015 • 90.8%</span></div>
+  <div class="head"><span>Class 12, CBSE — Surendra Nath Centenary School, Ranchi (90.8%) • 2013 – 2015</span></div>
   </div>
 </body>
 </html>

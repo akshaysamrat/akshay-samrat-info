@@ -375,8 +375,8 @@
       </div>
       <ol class="rules">
         <li><b>Buttons first, AI second</b><span>Buttons and keywords answer first; the model is called only when it is needed.</span></li>
-        <li><b>The model extracts, code decides</b><span>The model returns validated JSON. It never sees the schedule or personal data, and it never writes patient text.</span></li>
-        <li><b>Every claim has a test</b><span>370+ integration tests, and a security campaign where each of the 12 fixes has its own regression test.</span></li>
+        <li><b>The model extracts, code decides</b><span>The model returns validated JSON. It never sees the schedule or personal data, and the one short sentence it may suggest is checked before a patient sees it.</span></li>
+        <li><b>Every claim has a test</b><span>500+ integration tests, and a security campaign where each of the 10+ fixes has its own regression test.</span></li>
       </ol>
     </div>
   </section>
@@ -415,7 +415,7 @@
           <li><b>Design:</b> buttons first, AI second. The model only extracts intent as validated JSON; code decides, and the model never sees personal data or the schedule</li>
           <li><b>Built:</b> multi-clinic data isolation (Postgres row-level security), no double booking by database constraint, appointment state machine, signed and idempotent webhooks, metered LLM routing, clinic portal and operations console</li>
           <li><b>Clinic side:</b> owners and staff run the day from their own WhatsApp too: today's list, "Ramesh arrived", "30 min late", follow-ups</li>
-          <li><b>Tested:</b> 370+ integration tests, browser tests, and a security campaign with 12 fixes, each with a regression test</li>
+          <li><b>Tested:</b> 500+ integration tests, browser tests, and a security campaign with 10+ fixes, each with a regression test</li>
           <li><b>Live-tested (Dec 2026):</b> a recorded end-to-end demo (register a clinic, set up the team and rules, a patient books on WhatsApp, staff get alerts) and a 34-check live test on real WhatsApp, the portal and the console in English, Roman Hindi, Hindi and Maithili: 25 passed, 9 bugs found, the top 3 fixed the same day with regression tests, then one full gate run before deploy</li>
           <li><b>New:</b> a public site on Cloudflare Workers with a strict Content-Security-Policy and a hands-on booking demo in three languages</li>
           <li><b>Also:</b> staff-approved "Suggest with AI" answers for the clinic FAQ, checked by a real-model eval harness</li>
@@ -563,7 +563,7 @@
         <ul class="tight">
           <li>Buttons and keywords first; the model is called only when needed</li>
           <li>Phone numbers and names are removed before any model call, including hidden-character tricks</li>
-          <li>Output must pass a schema; the model never sees the schedule or writes patient text</li>
+          <li>Output must pass a schema; the model never sees the schedule, and any sentence it suggests is checked first</li>
         </ul></div>
       <div class="card"><h3>Caching and speed</h3>
         <ul class="tight">
@@ -585,7 +585,7 @@
       <div class="card"><h3>Proven by tests</h3>
         <ul class="tight">
           <li>370+ integration tests on a real Postgres (Testcontainers), plus browser tests (Playwright)</li>
-          <li>A security campaign found 12 weaknesses; each fix has a test that failed on the old code</li>
+          <li>A security campaign found 10+ weaknesses; each fix has a test that failed on the old code</li>
         </ul></div>
     </div>
   </section>
@@ -595,7 +595,7 @@
     <p class="sub">API and integration delivery across energy, pharma, retail supply chain, beverages and healthcare staffing.</p>
     <div class="tl">
       <div class="item">
-        <h3>Accelirate Inc.</h3><div class="when">May 2023 to present · Senior Integration Developer</div>
+        <h3>Accelirate Inc.</h3><div class="when">May 2023 to present · Senior Software Engineer</div>
         <details open><summary>Coca-Cola Inc. (global beverage enterprise)</summary>
           <ul class="tight">
             <li>Designed and presented an AI-powered sales assistant (product lookup to order and inventory) orchestrated with Einstein AI and a MuleSoft MCP server and client.</li>
@@ -612,7 +612,7 @@
         </details>
       </div>
       <div class="item">
-        <h3>Accenture</h3><div class="when">May 2021 to May 2023 · Application Developer</div>
+        <h3>Accenture</h3><div class="when">Sep 2021 to May 2023 · Application Development Analyst</div>
         <details><summary>Takeda Pharmaceuticals</summary>
           <ul class="tight"><li>Okta integration for registration; Salesforce integration for the back end.</li></ul>
         </details>
@@ -621,7 +621,7 @@
         </details>
       </div>
       <div class="item">
-        <h3>Tata Consultancy Services</h3><div class="when">May 2019 to Sep 2021 · MuleSoft Developer</div>
+        <h3>Tata Consultancy Services</h3><div class="when">May 2019 to Sep 2021 · Application Developer</div>
         <details><summary>NiSource Inc. (US energy utility)</summary>
           <ul class="tight">
             <li>REST APIs on Anypoint Platform; API specifications in RAML, published through Exchange.</li>
@@ -633,7 +633,7 @@
           <ul class="tight"><li>Proofs of concept for custom connectors with the Mule SDK, connecting databases and services.</li></ul>
         </details>
         <details><summary>Global automaker</summary>
-          <ul class="tight"><li>Java Spring applications deployed on AWS Lambda; converted complex DB2 scripts to AWS Aurora.</li></ul>
+          <ul class="tight"><li>Built and deployed employee leave and loss-of-pay (LOP) APIs in Java Spring on AWS Lambda; converted DB2 scripts to AWS Aurora.</li></ul>
         </details>
       </div>
     </div>
