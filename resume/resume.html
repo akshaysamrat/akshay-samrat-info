@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <title>Akshay Samrat, Resume</title>
-<!-- Source of Akshay_Samrat_Resume.pdf (must stay 2 pages). Rebuild the PDF with Edge (see README.md). -->
+<!-- Source of Akshay_Samrat_Resume.pdf (must stay 2 pages). Rebuild the PDF with Edge or the Swift script (see README.md). -->
 <style>
   @page { size:A4; margin:12mm 14mm; }
   :root { --ink:#16202c; --muted:#56657a; --line:#cfd8e3; --accent:#1d5fd1; --head:#111; }
   * { box-sizing:border-box; }
   body { margin:0; color:var(--ink); font:9pt/1.31 "Segoe UI", "Nirmala UI", system-ui, sans-serif; }
   h1 { font-size:23pt; margin:0; line-height:1.05; color:var(--head); letter-spacing:.01em; }
-  .role { color:var(--accent); font-weight:700; font-size:11.2pt; margin-top:4px; }
+  .role { color:var(--accent); font-weight:700; font-size:9.7pt; margin-top:4px; }
   .contact { color:var(--muted); font-size:8.2pt; margin-top:3px; padding-bottom:6px; border-bottom:2.5px solid var(--head); }
   .contact a { color:var(--accent); text-decoration:none; }
   h2 { font-size:10.6pt; letter-spacing:.06em; text-transform:uppercase; margin:9px 0 4px; padding-bottom:2px;
@@ -31,98 +31,96 @@
 </head>
 <body>
   <h1>AKSHAY SAMRAT</h1>
-  <div class="role">Agentic AI Systems Designer &amp; Enterprise Integration Architect (MCP / API-Led)</div>
+  <div class="role">Agentic AI Systems Designer · Customer AI Deployments · Enterprise Integration (MCP / API-Led)</div>
   <div class="contact">
     <a href="mailto:jobsforakshay08@gmail.com">jobsforakshay08@gmail.com</a> |
-    <a href="https://www.linkedin.com/in/akshay-samrat-309b25136/">linkedin.com/in/akshay-samrat-309b25136</a> |
-    <a href="https://akshaysamrat.github.io/akshay-samrat-info/">akshaysamrat.github.io/akshay-samrat-info</a> | India
+    <a href="https://www.linkedin.com/in/akshay-samrat-309b25136/">linkedin.com/in/akshay-samrat-309b25136</a> | India
   </div>
 
-  <h2>Executive Summary</h2>
-  <p><b>NVIDIA-Certified Professional in Agentic AI</b> and <b>Mule 4 Certified Developer</b> with 7+ years (since May 2019)
-  architecting enterprise APIs and guardrailed agentic AI systems, where LLMs interpret intent and deterministic,
-  access-controlled code executes actions. Designed and presented an enterprise Sales Assistant on a MuleSoft MCP Server/Client
-  for Coca-Cola, and built a multi-tenant WhatsApp appointment platform for clinics in India as a personal project, with a
-  team of AI agents that I direct and review. A PGPM from IMT Ghaziabad helps me turn business needs into
-  cost-disciplined products.</p>
+  <h2>Summary</h2>
+  <p>AI systems builder who takes LLM agents from a customer's problem to a running system. <b>7+ years (since May 2019)</b>
+  building enterprise integrations on MuleSoft for clients including Coca-Cola, Takeda, AmerisourceBergen and NiSource,
+  including designing and presenting an <b>MCP-based AI sales assistant</b> to Coca-Cola. As a <b>personal learning project,
+  now at pilot stage</b>, I am building a multilingual WhatsApp appointment assistant for clinics (English, Hindi and Maithili),
+  where the model understands and tested, access-controlled code acts. NVIDIA-Certified Professional: Agentic AI;
+  MuleSoft Certified Developer (Mule 4); PGPM, IMT Ghaziabad.</p>
 
-  <h2>Certifications &amp; Core Competencies</h2>
-  <table>
-    <tr><td>Certifications</td><td><b>NVIDIA-Certified Professional: Agentic AI</b> (Sep 2026 – Sep 2028) • <b>MuleSoft Certified Developer – Level 1 (Mule 4)</b></td></tr>
-    <tr><td>Agentic AI &amp; Guardrails</td><td>Model Context Protocol (MCP) Server &amp; Client, Tool Use &amp; Function Calling, Structured Outputs (Zod), Deterministic State Machines, PII Redaction (NFKC), LLM Routing &amp; Cost Metering, Prompt Prefix Caching, Eval Harnesses, Multi-Agent Teams with Code Gates, Spec-Driven Development with Coding Agents (Claude Code with Remote Control, Google Antigravity, NVIDIA Nemotron)</td></tr>
-    <tr><td>Application &amp; Data</td><td>TypeScript, Node.js 22, NestJS (Fastify), Next.js 16, PostgreSQL 16 (Row-Level Security, btree_gist Exclusion Constraints, Transactional Outbox), Valkey / Redis, BullMQ, Drizzle ORM, Vitest, Testcontainers, Playwright, Docker, Caddy, Python, FastAPI</td></tr>
-    <tr><td>Enterprise Integration</td><td>Mule 4, API-Led Connectivity, RAML, Anypoint Exchange &amp; API Manager, DataWeave, CloudHub, Custom Mule SDK Connectors, IBM MQ, WhatsApp Cloud API, Salesforce, Workday, Okta, Auth0</td></tr>
-    <tr><td>Languages</td><td>English, Hindi, Maithili (native speaker)</td></tr>
-    <tr><td>Cloud &amp; DevOps</td><td>Azure (VMs, Run Command, VNet peering, Cost Management), AWS (EC2, SSM, AMIs, Lambda, Bedrock, S3, Aurora), Oracle Cloud (Always Free Arm, Bastion, Vault), Cloudflare Workers, systemd, Tailscale, Java, Spring, Maven, MySQL, Git, CI/CD</td></tr>
-  </table>
-
-  <h2>Featured Agentic AI Systems</h2>
-  <div class="head"><span>Multi-Tenant WhatsApp Clinic Assistant <span class="tag">(Personal Project • Lead Architect)</span></span><span class="when">2026 • TypeScript</span></div>
+  <h2>Customer-Facing AI Delivery</h2>
   <ul>
-    <li><b>Product &amp; Architecture Ownership:</b> Multi-clinic SaaS (clinics → branches → doctors) where English, Hindi and Maithili-speaking patients book, reschedule, check in and share reports on WhatsApp; clinic owners and staff run the day from their own WhatsApp (today's list, arrivals, delays, follow-ups), with a Next.js clinic portal and an operations console. Directed coding agents milestone by milestone from a 1,500-line architecture spec; reviewed every diff and led the demos. <b>Status:</b> live on Oracle Cloud (Mumbai) since Dec 2026 and pilot-ready; Android staff app on Google Play internal testing (native Kotlin / Jetpack Compose version in progress); public site on Cloudflare Workers with a strict CSP and a 3-language booking demo.</li>
-    <li><b>"Deterministic First, AI Second" Guardrails:</b> Interactive buttons, lists and multilingual keyword fast-paths resolve ≥75% of patient messages with zero LLM tokens. LLMs only return schema-validated JSON (Zod) behind a deterministic reply guard; models never see live schedules, write to the DB or produce unverified patient text. Staff-approved "Suggest with AI" FAQ drafts, scored by a real-model eval harness with one repair retry.</li>
-    <li><b>Database-Enforced Multi-Tenancy &amp; Correctness:</b> Forced PostgreSQL Row-Level Security for tenant isolation, btree_gist exclusion constraints against double booking, state-machine appointment transitions and a transactional outbox.</li>
-    <li><b>Security &amp; Verification:</b> Found and fixed 12 vulnerabilities with regression tests (NFKC-normalized PII redaction before LLM calls, constant-time HMAC webhook checks, magic-byte file sniffing, SSRF-safe webhooks); <b>370+ Testcontainers integration tests</b>, Playwright E2E and <b>4,400+ cross-tenant IDOR checks</b>.</li>
-    <li><b>End-to-End Live Testing:</b> Recorded a full product demo (clinic onboarding, team and booking rules, patient booking on WhatsApp, staff alerts) and ran a 34-check live test on real WhatsApp, portal and console in English, Roman Hindi, Hindi and Maithili (25 passed, 9 bugs found); fixed the top 3 the same day with regression tests, and planning agents turned the rest into 32 exact build orders.</li>
-    <li><b>Multi-Agent Build Team:</b> Claude Code reviews; a Gemini-based manager agent (Google Antigravity) writes small work orders; builder, tester, security and docs agents on free NVIDIA Nemotron models work only on their own branches behind a code gate. Batch build, then one review, one gate run on the exact commit and one deploy with a rollback point.</li>
-    <li><b>Phone-Driven Operations on Free Credits:</b> An always-on AWS EC2 seat runs Claude Code (systemd, Remote Control), so I direct and review the work from my phone; builder and gate machines start only per job; Oracle Cloud Always Free Arm servers (Bastion-only SSH, OCI Vault) run production. A DPDP rule keeps patient data in India.</li>
-    <li><b>Cost &amp; Latency:</b> Sub-200 ms webhook ingestion decoupled from BullMQ/Valkey workers; pluggable LLM router (Amazon Bedrock / OpenAI-compatible) with response caching, cache-friendly prompt ordering, shadow-mode evaluation and per-tenant micro-USD metering.</li>
+    <li><b>In front of the customer:</b> designed and presented an AI sales assistant to Coca-Cola; led a team of 4 developers for Hayes Locums' client portal; gathered requirements directly with the client at NiSource, a US energy utility.</li>
+    <li><b>Into the systems they already run:</b> 7 years connecting Salesforce, Workday, Okta, Auth0, IBM MQ, SFTP and SOAP back-ends; the learning project is built on the WhatsApp Cloud API, the channel patients and clinic staff already use.</li>
+    <li><b>Tested the way it will be used:</b> ran a 34-check end-to-end test of the learning project on real WhatsApp, a web portal and an operations console in English, Roman Hindi, Hindi and Maithili (25 passed, 9 bugs found), fixed the top 3 the same day with regression tests, and turned the rest into scoped build orders.</li>
+  </ul>
+
+  <h2>AI Systems</h2>
+  <div class="head"><span>Multilingual WhatsApp Clinic Assistant <span class="tag">(Personal Learning Project • Pilot Stage)</span></span><span class="when">2026 • TypeScript</span></div>
+  <ul>
+    <li><b>Product:</b> multi-clinic design (clinics → branches → doctors). Patients book, reschedule, check in and share reports on WhatsApp; staff run the day from their own WhatsApp (today's list, arrivals, delays, follow-ups), a Next.js portal and an operations console. Android staff app on Google Play internal testing. Hosted in India (Oracle Cloud, Mumbai), so patient data stays in the country under DPDP.</li>
+    <li><b>Deterministic first, AI second:</b> buttons, lists and multilingual keyword rules answer first, with zero LLM tokens. The model only fills a Zod-validated JSON shape; code finds slots and books. A reply guard blocks any model sentence that contains a time, a price, a link or a medicine word. Names and phone numbers are redacted before every model call. Urgent symptoms are caught by rules and handed to a person.</li>
+    <li><b>Model routing and cost control:</b> one AI gateway for every call: budget check, PII redaction, response cache, route, call with retries and a fallback model, schema check with one repair retry, cost record. Routes are per task and stored in the database, with per-clinic overrides and an optional shadow model that scores a sample of calls. A monthly AI budget per clinic falls back to buttons only; every call is metered in micro-USD.</li>
+    <li><b>Evals and tracing:</b> versioned prompts per AI task; an eval CLI with about 130 labelled cases across chat turns, intent parsing, staff commands and 12 prompt-injection cases; a per-call trace view in the console (model, prompt version, tokens, cost, latency, outcome).</li>
+    <li><b>Correctness and security:</b> PostgreSQL row-level security per clinic, exclusion constraints against double booking, an appointment state machine, a transactional outbox, and signed, de-duplicated webhooks with work queued to BullMQ workers. Found and fixed 10+ weaknesses, each with a regression test; <b>500+ integration tests</b> on a real Postgres (Testcontainers), Playwright E2E and about <b>4,400 cross-clinic access checks</b>.</li>
+    <li><b>How it is built:</b> I own the architecture spec, test on the real channel and decide what ships. A team of AI coding agents (Claude Code as reviewer, a Gemini-based manager, and builder, tester and security agents on NVIDIA Nemotron) works on its own branches behind a code gate: one review, one gate run and one deploy with a rollback point per batch, directed from my phone through an always-on cloud seat.</li>
   </ul>
 
   <div class="keep">
-  <div class="head"><span>Enterprise AI Sales Assistant <span class="tag">(Presented to Coca-Cola Inc.)</span></span><span class="when">2025 – 2026 • MuleSoft MCP &amp; Einstein AI</span></div>
+  <div class="head"><span>Enterprise AI Sales Assistant <span class="tag">(Presented to Coca-Cola)</span></span><span class="when">2025 – 2026 • MuleSoft MCP &amp; Einstein AI</span></div>
   <ul>
-    <li>Conversational sales assistant spanning product lookup, order creation and inventory management, orchestrated via <b>Salesforce Einstein AI</b> and connected to enterprise back-ends through a custom <b>MuleSoft MCP Server and Client</b>, with a Python/Streamlit interface.</li>
+    <li>Conversational assistant from product lookup to order creation and inventory, orchestrated through <b>Salesforce Einstein AI</b> and connected to enterprise back-ends only through a custom <b>MuleSoft MCP server and client</b>, with a Python/Streamlit interface built with AI coding tools.</li>
   </ul>
   </div>
 
   <div class="keep">
-  <div class="head"><span>Self-Healing Laptop Runbook <span class="tag">(Personal)</span></span><span class="when">2026 • PowerShell</span></div>
-  <ul>
-    <li>A decision-graph runbook that an AI agent runs every 3 hours to keep a development laptop fast: it measures memory, disk and crash dumps, applies one whitelisted fix (about 0.5 GB freed in one pass), never kills a process, and lists what needs a human.</li>
-  </ul>
-  </div>
-
   <h2>Professional Experience</h2>
-  <div class="keep">
-  <div class="head"><span>Senior Integration Developer — Accelirate Inc.</span><span class="when">May 2023 – Present • Pune / Remote</span></div>
-  <div class="client">Client: Coca-Cola Inc. (Global Beverage Enterprise)</div>
+  <div class="head"><span>Senior Software Engineer — Accelirate</span><span class="when">May 2023 – Present • Pune / Remote</span></div>
+  <div class="client">Client: Coca-Cola (Global Beverage Enterprise)</div>
   <ul>
-    <li>Designed and presented the AI-powered Sales Assistant above, bridging conversational workflows with governed order and inventory APIs.</li>
-    <li>Owned mission-critical Print &amp; Apply supply-chain integrations for automated labeling and packaging; led the modernization of core Shipping Fulfillment APIs from Mule 3 to Mule 4.</li>
+    <li>Designed and presented the AI Sales Assistant above, connecting conversational workflows to governed order and inventory APIs.</li>
+    <li>Owned the Print &amp; Apply supply-chain integrations for automated labelling and packaging; led the move of core Shipping Fulfilment APIs from Mule 3 to Mule 4.</li>
   </ul>
   <div class="client">Client: Hayes Locums (Healthcare Staffing &amp; Facility Management)</div>
   <ul>
-    <li>Led a team of 4 developers delivering a client portal and API layer for staffing, scheduling and timesheets; implemented Auth0 authentication and MuleSoft user-level access control for embedded Tableau dashboards.</li>
+    <li>Led a team of 4 developers delivering a client portal and API layer for staffing, scheduling and timesheets; built Auth0 sign-in and MuleSoft user-level access control for embedded Tableau dashboards.</li>
   </ul>
   </div>
 
   <div class="keep">
-  <div class="head"><span>Application Developer — Accenture</span><span class="when">May 2021 – May 2023</span></div>
+  <div class="head"><span>Application Development Analyst — Accenture</span><span class="when">Sep 2021 – May 2023</span></div>
   <div class="client">Clients: Takeda Pharmaceuticals &amp; AmerisourceBergen</div>
   <ul>
-    <li>Okta-based user registration and identity lifecycle integrations with Salesforce (Takeda); reusable hub-and-spoke orchestration APIs for Salesforce data synchronization (AmerisourceBergen).</li>
+    <li>Technical lead for MuleSoft delivery. Takeda: MuleSoft middleware between OutSystems and Mendix front ends, Okta (registration and sign-in) and Salesforce. AmerisourceBergen: reusable hub-and-spoke orchestration APIs integrating with Salesforce CRM.</li>
   </ul>
   </div>
 
   <div class="keep">
-  <div class="head"><span>MuleSoft Developer — Tata Consultancy Services (TCS)</span><span class="when">May 2019 – Sep 2021 • Bengaluru</span></div>
-  <div class="client">Clients: NiSource Inc. (US Energy Utility) &amp; Global Automaker</div>
+  <div class="head"><span>Application Developer — Tata Consultancy Services (TCS)</span><span class="when">May 2019 – Sep 2021 • Bengaluru</span></div>
+  <div class="client">Clients: NiSource (US Energy Utility), JDA Software &amp; Fiat Chrysler</div>
   <ul>
-    <li>RAML specs and REST APIs on Anypoint Exchange with Basic Auth and Client ID policies; Workday, SOAP, HTTP and SFTP integrations; migrated legacy IBM DataPower flows to MuleSoft.</li>
-    <li>Custom Mule SDK connector PoCs; Java Spring microservices on AWS Lambda; migrated DB2 procedures to AWS Aurora.</li>
+    <li>RAML specs and REST APIs on Anypoint Exchange with basic auth and client ID policies; Workday, SOAP, HTTP, SFTP and IBM MQ integrations; migrated legacy IBM DataPower flows to MuleSoft; gathered requirements directly with the client.</li>
+    <li>Custom Mule SDK connector proofs of concept; Java Spring applications on AWS Lambda; converted DB2 scripts to AWS Aurora.</li>
   </ul>
+  </div>
+
+  <div class="keep">
+  <h2>Skills &amp; Certifications</h2>
+  <table>
+    <tr><td>Certifications</td><td><b>NVIDIA-Certified Professional: Agentic AI</b> (Sep 2026 – Sep 2028) • <b>MuleSoft Certified Developer – Level 1 (Mule 4)</b></td></tr>
+    <tr><td>LLM systems</td><td>Model Context Protocol (server and client), tool and function calling, structured outputs, model routing with fallback and shadow evaluation, prompt and response caching, eval harnesses, prompt-injection testing, PII redaction, reply guards, multi-agent coding teams</td></tr>
+    <tr><td>Integration (core strength)</td><td>Mule 4, API-led connectivity, RAML, DataWeave, Anypoint Exchange and API Manager, CloudHub, custom Mule SDK connectors, IBM MQ, WhatsApp Cloud API, Salesforce, Workday, Okta, Auth0</td></tr>
+    <tr><td>Hands-on languages</td><td>DataWeave, Java (Spring), Python (with AI coding tools), SQL</td></tr>
+    <tr><td>Project stack (agent-built, directed by me)</td><td>TypeScript, Node.js, NestJS, Next.js, PostgreSQL (row-level security, exclusion constraints, outbox), Valkey / Redis, BullMQ, Vitest, Testcontainers, Playwright, Docker</td></tr>
+    <tr><td>Cloud</td><td>AWS (EC2, Lambda, S3, Aurora), Azure, Oracle Cloud, Cloudflare Workers, Linux, Git</td></tr>
+    <tr><td>Spoken languages</td><td>English, Hindi, Maithili (native speaker)</td></tr>
+  </table>
   </div>
 
   <div class="keep edu">
   <h2>Education &amp; Publications</h2>
-  <div class="head"><span>Post Graduate Programme in Management (PGPM) — IMT Ghaziabad</span><span class="when">2020 – 2021</span></div>
-  <p>Business Strategy, Operations &amp; Team Management</p>
-  <div class="head"><span>B.Tech in Computer Science and Engineering — SRM Institute of Science and Technology, Chennai</span><span class="when">2015 – 2019</span></div>
-  <p>89.08% (8.67 GPA) • Technical Head, Gen Hybrid Labs • Published research: IJAST
+  <div class="head"><span>Post Graduate Programme in Management (PGPM, part-time) — IMT Ghaziabad</span><span class="when">2020 – 2021</span></div>
+  <div class="head"><span>B.Tech, Computer Science &amp; Engineering — SRM Institute of Science and Technology, Chennai</span><span class="when">2015 – 2019</span></div>
+  <p>8.67 GPA • Technical Head, Gen Hybrid Labs • Published research: IJAST
     (<a href="http://sersc.org/journals/index.php/IJAST/article/view/10819" style="color:var(--accent);text-decoration:none">sersc.org/journals/index.php/IJAST/article/view/10819</a>)</p>
-  <div class="head"><span>Intermediate (12th), CBSE — Surendra Nath Centenary School, Ranchi</span><span class="when">2013 – 2015</span></div>
-  <p>90.8%</p>
+  <div class="head"><span>Class 12, CBSE — Surendra Nath Centenary School, Ranchi</span><span class="when">2013 – 2015 • 90.8%</span></div>
   </div>
 </body>
 </html>
